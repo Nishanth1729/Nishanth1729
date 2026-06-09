@@ -32,6 +32,11 @@ End-to-end MLOps system for price prediction  FastAPI inference serving, Docker 
 Evaluates the quality of AI-assisted coding sessions using LLM-based scoring (Llama 3.3 70B via Groq). Generates structured insights across prompt clarity, iteration efficiency, and debugging approach with radar chart visualization.
 `JavaScript` `Groq` `LLM Evaluation` `Structured Outputs`
 
+#### 🧠 [Ollive AI Assistant eval](https://github.com/Nishanth1729/ollive-ai-assistant-eval)
+Built a 27-prompt eval suite spanning factual accuracy, hallucination resistance, adversarial/safety probing, bias detection, and multi-turn memory — with automated LLM-as-judge scoring and one-click PDF report generation. 
+Deployed and compared a publicly hosted OSS model (Qwen2.5-0.5B on Hugging Face Spaces) against a Groq-backed frontier LLM (LLaMA 3.3-70B) in a live Streamlit app — with token-aware memory, tool use, safety guardrails, and latency/cost tradeoffs documented.
+`Python` `Streamlit` `LLM Evaluation` `Groq API` `Hugging Face` `Prompt Engineering` `Qwen` `LLaMA` `Guardrails` `Observability` `Langfuse` `Structured Outputs` `AI Safety`
+
 ---
 
 ### 📌 What I'm focused on
