@@ -2,7 +2,7 @@
 
 ### Machine Learning Engineer · Domain-Aligned AI · Reliable ML Systems
 
-I build ML systems where **predictable performance is non-negotiable** — confidence-aware models, reliability evaluation pipelines, and production guardrails for high-stakes financial and enterprise environments.
+I build ML systems where **predictable performance is non-negotiable** - confidence-aware models, reliability evaluation pipelines, and production guardrails for high-stakes financial and enterprise environments.
 
 Currently working on tokenized real-estate valuation at **SkyTrade Inc.**, where I focus on making model outputs trustworthy enough to act on.
 
